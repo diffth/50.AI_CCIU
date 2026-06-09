@@ -1,0 +1,19 @@
+# API keys and secrets
+.env
+.env.local
+.env.*.local
+service-account*.json
+secret*.json
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
